@@ -1,6 +1,6 @@
 # QR コード
 
-資料の一覧と、各 Case の資料のページを開く QR コードです。PNG・SVG・PDF（印刷用）があります。
+資料の一覧と、各 Case の資料と付録のページを開く QR コードです。PNG・SVG・PDF（印刷用）があります。
 
 | Case | 開くページ | PNG |
 |---|---|---|
@@ -14,3 +14,11 @@
 | 62 | https://wacasg.github.io/aipm/case62/ | [Case062_QR.png](Case062_QR.png) |
 | 68 | https://wacasg.github.io/aipm/case68/ | [Case068_QR.png](Case068_QR.png) |
 | 69 | https://wacasg.github.io/aipm/case69/ | [Case069_QR.png](Case069_QR.png) |
+| 付録A | https://wacasg.github.io/aipm/appendix-a/ | [AppendixA_QR.png](AppendixA_QR.png) |
+| 付録B | https://wacasg.github.io/aipm/appendix-b/ | [AppendixB_QR.png](AppendixB_QR.png) |
+| 付録C | https://wacasg.github.io/aipm/appendix-c/ | [AppendixC_QR.png](AppendixC_QR.png) |
+| 付録G | https://wacasg.github.io/aipm/appendix-g/ | [AppendixG_QR.png](AppendixG_QR.png) |
+| 付録H | https://wacasg.github.io/aipm/appendix-h/ | [AppendixH_QR.png](AppendixH_QR.png) |
+| 付録I | https://wacasg.github.io/aipm/appendix-i/ | [AppendixI_QR.png](AppendixI_QR.png) |
+| 付録J | https://wacasg.github.io/aipm/appendix-j/ | [AppendixJ_QR.png](AppendixJ_QR.png) |
+| 付録K | https://wacasg.github.io/aipm/appendix-k/ | [AppendixK_QR.png](AppendixK_QR.png) |
