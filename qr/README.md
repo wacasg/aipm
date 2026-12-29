@@ -1,9 +1,10 @@
 # QR コード
 
-各 Case の資料のページを開く QR コードです。PNG・SVG・PDF（印刷用）があります。
+資料の一覧と、各 Case の資料のページを開く QR コードです。PNG・SVG・PDF（印刷用）があります。
 
 | Case | 開くページ | PNG |
 |---|---|---|
+| 資料の一覧 | https://wacasg.github.io/aipm/ | [Site_QR.png](Site_QR.png) |
 | 2 | https://wacasg.github.io/aipm/case2/ | [Case002_QR.png](Case002_QR.png) |
 | 3 | https://wacasg.github.io/aipm/case3/ | [Case003_QR.png](Case003_QR.png) |
 | 4 | https://wacasg.github.io/aipm/case4/ | [Case004_QR.png](Case004_QR.png) |
