@@ -2,12 +2,11 @@
 
 「やってみよう」の練習用の資料です。すべて架空のものです。
 
-- 資料：AI活用マップの記入例（病院の医事課）
-- 使い方：病院の場面。一覧に行がない業務を選び、申し出の表を書く
+- 資料：AI活用マップの見本（病院の医事課）
+- 使い方：医事課の主任になり、部下の3つの申し出を、試せるか見分ける
 - ページ：https://wacasg.github.io/aipm/case69/
 - QR コード：[Case069_QR.png](../qr/Case069_QR.png)
 
 ## ファイル
 
-- [case69_ichiran.pdf](case69_ichiran.pdf)
-- [case69_ichiran.xlsx](case69_ichiran.xlsx)
+- [AI活用マップの見本（Google スプレッドシート）](https://docs.google.com/spreadsheets/d/1jj_BEmjvW5ylFJHBa22oBkiZcukwoBFtdRlg7MKbAi4/edit)
