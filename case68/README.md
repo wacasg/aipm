@@ -2,12 +2,11 @@
 
 「やってみよう」の練習用の資料です。すべて架空のものです。
 
-- 資料：AI活用マップの記入例（社会福祉法人）
-- 使い方：介護施設の場面。書類のタブを「読む」「書く・申し出る」「知っておく」に分ける
+- 資料：AI活用マップの見本（社会福祉法人）
+- 使い方：施設の推進者になり、見本の行を見て、職員の4つの質問に答える
 - ページ：https://wacasg.github.io/aipm/case68/
 - QR コード：[Case068_QR.png](../qr/Case068_QR.png)
 
 ## ファイル
 
-- [case68_ai_map.pdf](case68_ai_map.pdf)
-- [case68_ai_map.xlsx](case68_ai_map.xlsx)
+- [AI活用マップの見本（Google スプレッドシート）](https://docs.google.com/spreadsheets/d/1_jCctvOAUWBw4b11jemo6abovFb0OB3yFH68Llog6j4/edit)
