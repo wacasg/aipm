@@ -14,7 +14,6 @@
 | 62 | https://wacasg.github.io/aipm/case62/ | [Case062_QR.png](Case062_QR.png) |
 | 68 | https://wacasg.github.io/aipm/case68/ | [Case068_QR.png](Case068_QR.png) |
 | 69 | https://wacasg.github.io/aipm/case69/ | [Case069_QR.png](Case069_QR.png) |
-| 付録A | https://wacasg.github.io/aipm/appendix-a/ | [AppendixA_QR.png](AppendixA_QR.png) |
 | 付録B | https://wacasg.github.io/aipm/appendix-b/ | [AppendixB_QR.png](AppendixB_QR.png) |
 | 付録C | https://wacasg.github.io/aipm/appendix-c/ | [AppendixC_QR.png](AppendixC_QR.png) |
 | 付録G | https://wacasg.github.io/aipm/appendix-g/ | [AppendixG_QR.png](AppendixG_QR.png) |
